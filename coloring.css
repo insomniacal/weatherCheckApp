@@ -1,6 +1,29 @@
 .firstText {
     text-align: center;
     font-family: 'Arial', sans-serif;
+    color: #0a9bfc;
+    margin-top: 30px;
+    text-shadow: black 0.2em 0.2em 0.3em;
+}
+
+.userAct {
+    text-align: center;
+    font-family: 'Arial', sans-serif;
     color: #5d92b6;
-    margin-top: 50px;
+    margin-top: 20px;
+}
+
+
+.temperature {
+    text-align: center;
+    font-family: 'Arial', sans-serif;
+    color: #000000;
+    margin-top: 20px;
+    font-size: 24px;
+    text-shadow: rgb(128, 97, 97) 0.1em 0.1em 0.2em;
+}
+
+    body {
+    background-image: url("https://cdn.mos.cms.futurecdn.net/kYbqwiTPY8mSk5HZ6MzpzF.jpg");
+    background-size: cover;
 }
